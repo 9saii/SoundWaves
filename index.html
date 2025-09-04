@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound Waves Animation</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #000;
+            margin: 0;
+        }
+        .sound-wave {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .bar {
+            width: 10px;
+            animation: wave 1s ease-in-out infinite;
+        }
+        .bar:nth-child(1) { animation-delay: 0s; height: 20px; background-color: #ff0000; }
+        .bar:nth-child(2) { animation-delay: 0.1s; height: 40px; background-color: #ff7f00; }
+        .bar:nth-child(3) { animation-delay: 0.2s; height: 60px; background-color: #ffff00; }
+        .bar:nth-child(4) { animation-delay: 0.3s; height: 80px; background-color: #7fff00; }
+        .bar:nth-child(5) { animation-delay: 0.4s; height: 100px; background-color: #00ff00; }
+        .bar:nth-child(6) { animation-delay: 0.5s; height: 80px; background-color: #00ff7f; }
+        .bar:nth-child(7) { animation-delay: 0.6s; height: 60px; background-color: #00ffff; }
+        .bar:nth-child(8) { animation-delay: 0.7s; height: 40px; background-color: #007fff; }
+        .bar:nth-child(9) { animation-delay: 0.8s; height: 20px; background-color: #0000ff; }
+        @keyframes wave {
+            0%, 100% { transform: scaleY(1); }
+            50% { transform: scaleY(0.5); }
+        }
+    </style>
+</head>
+<body>
+    <div class="sound-wave">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+</body>
+</html>
